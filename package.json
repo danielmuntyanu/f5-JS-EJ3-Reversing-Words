@@ -1,0 +1,15 @@
+{
+  "name": "ej-js-reversing-words",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "dependencies": {
+    "vitest": "^4.1.7"
+  }
+}
