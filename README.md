@@ -7,9 +7,9 @@
 
 ### Algoritmo: 
 1. Borrar espacios con función trim() de objeto String.
-2. Convertir String a Array con funcion split("") para tener un Array de cada caracter.
-3. Invocar reverse() para invertir el orden de los caracteres. 
-4. Convertir Array a String con join("") para unir los caracteres en un String.
+2. Convertir String a Array con funcion split(" ").
+3. Invocar reverse() para invertir el orden de las palabras. 
+4. Convertir Array a String con join("") para unir las palabras en un String.
 5. Imprimir el resultado.
 
 
