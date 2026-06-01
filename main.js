@@ -1,7 +1,7 @@
 import {reverseWord} from "./js/reversing-words.js"
 
 function app () {
-    reverseWord();
+    reverseWord("Reverse my words");
 }
 
 app();
